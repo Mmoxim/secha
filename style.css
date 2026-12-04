@@ -116,3 +116,33 @@ body { position:relative; isolation:isolate; }
   .ground-extension > div {background-size:auto 100%;}
 }
 footer {background:rgb(22 21 20 / 65%);}
+
+.mobile-sky {display:none;}
+@media (max-width:767px) {
+  body {background-image:none;}
+  .mobile-sky {
+    display:block; position:absolute; inset:0 0 auto;
+    height:calc(max(0px,var(--landscape-top,0px)) + 216.667vw);
+    z-index:-2; pointer-events:none;
+  }
+  .mobile-sky::before {
+    content:""; display:block; position:sticky; top:0;
+    height:216.667vw;
+    background:url("./assets/secha-mobile.webp") top center / 100% auto no-repeat;
+  }
+}
+
+.hero .cover {
+  display:block; z-index:0; width:60%; height:100%;
+  object-fit:cover; object-position:50% 28%;
+  mask-image:linear-gradient(to right,transparent,#000 31%,#000 84%,transparent),linear-gradient(to bottom,#000 70%,transparent);
+  mask-composite:intersect;
+}
+.hero .intro {position:relative;z-index:1;}
+@media (max-width:650px) {
+  .hero .cover {width:62%;height:16rem;object-position:54% 22%;
+    mask-image:linear-gradient(to right,transparent,#000 27%,#000 90%,transparent),linear-gradient(to bottom,#000 62%,transparent);}
+  .hero .intro {padding-top:2.5rem;}
+  .hero .eyebrow {max-width:42%;font-size:.76rem;}
+  .hero .tag {margin-top:3rem;}
+}
