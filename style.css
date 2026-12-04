@@ -116,3 +116,43 @@ body { position:relative; isolation:isolate; }
   .ground-extension > div {background-size:auto 100%;}
 }
 footer {background:rgb(22 21 20 / 65%);}
+
+.mobile-sky {display:none;}
+@media (max-width:767px) {
+  body {background-image:none;}
+  .mobile-sky {
+    display:block; position:absolute; inset:0 0 auto;
+    height:calc(max(0px,var(--landscape-top,0px)) + 216.667vw);
+    z-index:-2; pointer-events:none;
+  }
+  .mobile-sky::before {
+    content:""; display:block; position:sticky; top:0;
+    height:216.667vw;
+    background:url("./assets/secha-mobile.webp") top center / 100% auto no-repeat;
+  }
+}
+
+.hero .cover {
+  display:block; z-index:0; width:60%; height:100%;
+  object-fit:cover; object-position:50% 28%;
+  mask-image:linear-gradient(to right,transparent,#000 31%,#000 84%,transparent),linear-gradient(to bottom,#000 70%,transparent);
+  mask-composite:intersect;
+}
+.hero .intro {position:relative;z-index:1;}
+@media (max-width:767px) {
+  .hero {
+    display:grid;
+    grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+    align-items:center;
+    padding:1.25rem 5% 2rem;
+  }
+  .hero .intro {display:contents;}
+  .hero .eyebrow {grid-area:1 / 1;align-self:end;max-width:16ch;font-size:.75rem;margin:0;}
+  .hero h1 {grid-area:2 / 1;align-self:start;z-index:1;font-size:clamp(3.5rem,17vw,6rem);margin:.2rem 0 0;}
+  .hero .cover {
+    grid-area:1 / 2 / 3 / 3;position:relative;inset:auto;width:110%;height:clamp(12rem,52vw,19rem);
+    object-position:50% 25%;mask-image:radial-gradient(ellipse 79% 73% at 55% 43%,black 48%,transparent 87%);
+  }
+  .hero .tag,.hero .actions {grid-column:1 / -1;}
+  .hero .tag {margin:1rem 0 1.4rem;}
+}
