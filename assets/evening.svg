@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox" gradientTransform="rotate(0)"><stop stop-color="#251e25"/><stop offset=".55" stop-color="#483138"/><stop offset=".78" stop-color="#83524b"/><stop offset="1" stop-color="#362b30"/></linearGradient>
+ <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#3b2c2b"/><stop offset="1" stop-color="#211d20"/></linearGradient>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h1600v640H0z"/>
+<path fill="#594147" d="M0 457Q95 435 180 446T390 439Q510 410 607 434T825 443Q950 419 1077 434T1320 419Q1440 403 1600 429V640H0Z"/>
+<path fill="#453339" d="M0 472Q95 449 203 460T413 475Q552 441 655 459T893 451Q1027 417 1170 449T1410 450Q1525 431 1600 443V640H0Z"/>
+<path fill="url(#earth)" d="M0 497Q106 456 225 483T465 500Q578 462 709 479T953 468Q1080 431 1218 469T1461 481Q1545 455 1600 464V640H0Z"/>
+<path fill="#1f1b1c" d="M0 538Q139 485 285 521T584 548Q713 514 837 526T1100 509Q1231 480 1351 513T1600 521V640H0Z"/>
+<path filter="url(#paper)" opacity=".07" d="M0 0h1600v640H0z"/>
+</svg>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#191715"><title>Сеча — тактическая карточная игра</title><link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script></head>
+<body><div class="ground-extension" aria-hidden="true"><div></div></div><header><div class="wrap bar"><a class="brand" href="#top">Сеча</a><nav aria-label="Разделы сайта"><a href="#rules">Как играть</a><a href="#about">Об игре</a><a href="#heroes">Герои</a></nav></div></header>
+<main id="top"><section class="hero"><img class="cover" src="./assets/kolovrat.jpg" alt="Евпатий Коловрат под знаменем дружины" fetchpriority="high"><div class="wrap intro"><div class="eyebrow">Тактическая карточная игра</div><h1>Сеча</h1><p class="tag">Девять героев. Две дружины.<br>Одна сеча.</p><div class="actions"><a class="btn primary" href="#rules">Как играть</a><a class="btn" href="#heroes">Каталог героев</a></div></div></section>
+<section id="rules" class="wrap section"><h2>Как играть в «Сечу»</h2>
+<p>В каждом раунде твои три героя сражаются против трёх героев соперника. Побеждает дружина с большей суммарной силой.</p>
+<details><summary>Подготовка</summary><p>Каждый игрок собирает колоду из девяти разных героев. В ней может быть не больше одной легендарной карты.</p>
+</details><details open><summary>Ход раунда</summary><ol>
+<li><strong>Выберите героев.</strong> Каждый выбирает три свои карты и кладёт их в ряд рубашкой вверх. Выложите ряды друг напротив друга. У каждого героя будет своё место — слева, в центре или справа.</li>
+<li><strong>Вскрывайте по одной карте.</strong> Перед первым раундом договоритесь, кто вскроет первую карту. Дальше чередуйтесь: если первый раунд начинаешь ты, второй начинает соперник, а третий — снова ты. В свой ход переверни одну свою закрытую карту. Если на ней сказано «при вскрытии», сразу примени способность. Затем ходит соперник. Продолжайте, пока все шесть карт не будут открыты.</li>
+<li><strong>Подсчитайте силу.</strong> Учтите прибавки и потери от способностей. Каждый складывает итоговую силу своих трёх героев. У кого сумма больше, тот выиграл раунд. При равной сумме победу за раунд никто не получает.</li>
+<li><strong>Отложите карты в «бито».</strong> Все шесть сыгранных карт выходят из игры до конца партии. Если партия продолжается, выбирайте следующую тройку из оставшихся героев. После первого раунда у каждого останется шесть карт, после второго — три.</li></ol>
+<p><strong>Закрытые карты тоже можно выбрать целью способности.</strong> Например, Казуб может поменять местами две закрытые карты соперника. При перестановке они остаются рубашкой вверх.</p>
+
+</details><details><summary>Победа в партии</summary><p>Вторая победа в раунде сразу приносит победу в партии. Если после третьего раунда двух побед ни у кого нет, выигрывает тот, кто взял больше раундов. При равном числе побед партия заканчивается вничью.</p>
+<p>Например, если ты выиграл первый раунд, а два следующих закончились вничью, ты побеждаешь со счётом 1:0. Если каждый выиграл по раунду, а третий завершился вничью, итог партии — ничья, 1:1.</p></details></section>
+<section id="about" class="twilight">
+  <div class="twilight-stage">
+
+    <div class="twilight-heading wrap">
+      <p class="eyebrow">Об игре</p>
+      <h2><span>Замысел</span><span>дружины</span></h2>
+    </div>
+  </div>
+  </section><div class="lower-world"><div class="twilight-ending wrap">
+    <figure class="twilight-print"><img src="./assets/card-back-3.png" loading="lazy" alt="Рубашка «Сечи» с золотым солнцем ЕК и плетёным орнаментом."></figure>
+    <div class="story"><p><strong>Сеча</strong> — тактическая карточная игра для двух игроков, вдохновлённая славянскими преданиями, северными сагами и историей дружины Евпатия Коловрата.</p><p>Собери собственный отряд из девяти уникальных героев, используй их способности, меняй расстановку сил на поле и предугадывай решения противника.</p><p>Здесь недостаточно собрать сильнейших воинов. Каждый герой способен изменить ход сражения, а одна своевременная перестановка — перевернуть исход всей битвы.</p><p>В Сече побеждает тот, кто умеет мыслить на шаг вперёд.</p></div>
+  </div>
+<section id="heroes" class="wrap section"><h2>Каталог героев</h2><div class="filters" role="group" aria-label="Фильтр по редкости"></div><div id="cards" class="cards"></div></section>
+
+<section id="illustrations" class="wrap section"><h2>Иллюстрации игры</h2><p>Портреты всех пятнадцати героев и рубашка карты. Выбери изображение, чтобы рассмотреть его целиком.</p><div id="gallery" class="gallery"></div></section></div></main><footer><div class="wrap bar"><span class="brand">Сеча</span><a href="#top">К началу</a></div></footer><dialog id="viewer" aria-labelledby="caption"><button id="close" autofocus>Закрыть</button><div id="frame"><img id="full" alt=""></div><div id="tools" hidden><button id="prev" aria-label="Предыдущий герой">‹</button><button id="card-mode">Карта</button><button id="art-mode">Иллюстрация</button><button id="next" aria-label="Следующий герой">›</button></div><p id="caption"></p></dialog></body></html>
